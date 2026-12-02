@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Iyanu David
 
-<!--
-**iyanudavidstandardteckhome/iyanudavidstandardteckhome** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build responsive websites and storefront concepts that help people understand an offer and take the next step.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Big Farmer USA](https://github.com/iyanudavidstandardteckhome/big-farmer-usa-portfolio)** — farm-to-market concept with product discovery, a buyer journey, and a Supabase-backed demo inquiry flow. [Open the demo](https://bigfarmerusa.netlify.app).
+- **Big Farmer International** — separate retail-and-wholesale market preview with a quote-first buyer brief.
+- **Paw & Kin** — low-glare pet-care storefront concept with product browsing and responsible placement guidance.
+
+The two newer concepts and their source are included in my [portfolio hub](https://github.com/iyanudavidstandardteckhome/iyanu-david-portfolio). They are portfolio demos, not client endorsements or live businesses.
+
+## What I work on
+
+- Responsive landing pages and product catalogs
+- E-commerce discovery and buyer journeys
+- Accessible interactions and practical contact flows
+- HTML, CSS, JavaScript, and Supabase Edge Functions
+
+I am open to freelance website projects and web opportunities. [Start a project](https://iyanudavidstandardteckhome.github.io/iyanu-david-portfolio/contact.html).
+
+*Some portfolio work was created with AI coding assistance; project READMEs describe demo behavior and limitations.*
